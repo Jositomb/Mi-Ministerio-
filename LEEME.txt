@@ -1,0 +1,18 @@
+MI MINISTERIO V1 · INSTALACIÓN EN GITHUB PAGES
+
+1. Crea un repositorio en GitHub.
+2. Descomprime este ZIP y sube todos los archivos directamente a la raíz del repositorio (no subas una carpeta).
+3. En Settings > Pages, selecciona Deploy from a branch, main y / (root); guarda.
+4. Abre el enlace que GitHub Pages te indique.
+5. En iPhone o iPad: Safari > Compartir > Añadir a pantalla de inicio.
+
+USO
+Introduce tema, duración, tipo y opcionalmente enlaces de jw.org.
+Pulsa "Copiar solicitud y abrir ChatGPT", pega la solicitud y envíala.
+Copia la respuesta, vuelve a Mi Ministerio, pégala y guarda.
+Comprueba las referencias antes de dirigir.
+La versión no incorpora IA dentro de la web ni necesita una clave API.
+Los datos se guardan por dispositivo y navegador; para llevarlos a otro usa Ajustes > Exportar / Importar.
+Sincronización automática entre dispositivos no incluida.
+Puedes imprimir el bosquejo desde el modo dirigir y seleccionar guardar como PDF.
+No es una aplicación oficial de jw.org.
