@@ -1,4 +1,4 @@
-MI MINISTERIO V1 · INSTALACIÓN EN GITHUB PAGES
+MI MINISTERIO V2 · INSTALACIÓN EN GITHUB PAGES
 
 1. Crea un repositorio en GitHub.
 2. Descomprime este ZIP y sube todos los archivos directamente a la raíz del repositorio (no subas una carpeta).
@@ -16,3 +16,6 @@ Los datos se guardan por dispositivo y navegador; para llevarlos a otro usa Ajus
 Sincronización automática entre dispositivos no incluida.
 Puedes imprimir el bosquejo desde el modo dirigir y seleccionar guardar como PDF.
 No es una aplicación oficial de jw.org.
+
+ACTUALIZACIÓN DESDE V1
+Antes de actualizar, exporta una copia JSON desde Ajustes. Sustituye los archivos en el mismo repositorio y conserva el mismo enlace; la clave de almacenamiento local no cambia. El cronómetro compacto permanece arriba a la derecha al leer.
