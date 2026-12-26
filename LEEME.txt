@@ -19,3 +19,12 @@ No es una aplicación oficial de jw.org.
 
 ACTUALIZACIÓN DESDE V1
 Antes de actualizar, exporta una copia JSON desde Ajustes. Sustituye los archivos en el mismo repositorio y conserva el mismo enlace; la clave de almacenamiento local no cambia. El cronómetro compacto permanece arriba a la derecha al leer.
+
+V3 — INICIO COMPACTO Y VÍDEOS
+- Inicio limpio, sugerencias dentro de Preparar; dos columnas de bosquejos en móvil, tres en pantallas medianas y cuatro en pantallas grandes.
+- Cada tarjeta tiene Dirigir, Editar, Favorito y menú de duplicar/eliminar.
+- En Preparar > Tu bosquejo > Vídeos adjuntos: añade archivos de vídeo (hasta 100 MB por archivo) o enlaces de jw.org.
+- Los vídeos locales se almacenan en IndexedDB de tu navegador. No se suben a internet. Recomendado MP4 compatible con tu dispositivo. Los enlaces se abren en jw.org.
+- En Modo dirigir, despliega Vídeos adjuntos; el cronómetro compacto de V2 se conserva.
+- Exportar copia JSON incluye los vídeos locales. El tamaño de la copia puede ser elevado. No borres datos del navegador sin copia.
+- Actualiza sustituyendo los archivos en el mismo repositorio GitHub Pages; no cambies el enlace para conservar tus datos locales.
