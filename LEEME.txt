@@ -28,3 +28,10 @@ V3 — INICIO COMPACTO Y VÍDEOS
 - En Modo dirigir, despliega Vídeos adjuntos; el cronómetro compacto de V2 se conserva.
 - Exportar copia JSON incluye los vídeos locales. El tamaño de la copia puede ser elevado. No borres datos del navegador sin copia.
 - Actualiza sustituyendo los archivos en el mismo repositorio GitHub Pages; no cambies el enlace para conservar tus datos locales.
+
+V4 — MOSAICO, UTILIZADOS Y PREPARACIÓN PLEGABLE
+- Inicio: tres columnas en la mayoría de iPhone, hasta cinco en pantallas grandes. Pulsa un título para dirigir; usa el menú ⋯ para editar, duplicar o eliminar.
+- El borrador pendiente aparece como tarjeta amarilla con Continuar. Se conserva un borrador activo, como en V3.
+- Los bosquejos utilizados se muestran en la nueva pestaña Utilizados, con fecha y buscador; no desaparecen ni se eliminan. La Biblioteca muestra pendientes.
+- Preparar se divide en Tema, Investigar, ChatGPT, Bosquejo y Vídeos. Abre y cierra los apartados; Guardar y Vista previa quedan accesibles.
+- Se conserva el formato de datos y vídeos de las versiones anteriores. Actualiza en el mismo repositorio y no borres los datos del navegador.
